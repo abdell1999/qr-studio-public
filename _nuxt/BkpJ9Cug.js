@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{V as e}from"#entry";var t=.1,n=.5;function r(e){return Math.min(n,Math.max(t,e))}var i={default(){return{dotsStyle:`square`,dotsFill:{kind:`solid`,color:`#000000`},cornersSquareStyle:`square`,cornersSquareColor:`#000000`,cornersDotStyle:`square`,cornersDotColor:`#000000`,backgroundFill:{kind:`solid`,color:`#ffffff`},logo:null}}},a=e(`url`),o=e(300),s=e(`M`),c=e(i.default());function l(){return{selectedType:a,sizePx:o,errorCorrection:s,design:c}}export{r as n,l as t};
